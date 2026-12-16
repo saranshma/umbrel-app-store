@@ -12,7 +12,7 @@ services:
   # per-app bridge network it was advertising the container's internal Docker IP,
   # which isn't reachable from other devices on the real LAN.
   server:
-    image: swapplications/uhf-server:2.2.1@sha256:90ea32c62e56f21cb605694501b8a63b6b786f06516633770d771cf325138aab
+    image: swapplications/uhf-server:2.3.0@sha256:6e5e738117f8ab65f3157a5eec561833e7ee311d281a474a6d73d32b002e52ae
     init: true
     restart: on-failure
     stop_grace_period: 1m
