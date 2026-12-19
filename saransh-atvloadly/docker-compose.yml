@@ -6,7 +6,7 @@ services:
   # avahi-daemon + dbus sockets (both present and running on umbrelOS).
   # Web UI is served directly on port 5533.
   server:
-    image: bitxeno/atvloadly:v0.9.1@sha256:c1c9bae77295d744a9d7709925c281cbeb87b427ca04178a01cc82a1b435cddc
+    image: bitxeno/atvloadly:v0.9.2@sha256:b8a575c1ba4fb47cc3b7d4111b55ea157c9584fb9550eebdeb0cc12ea7db854f
     init: true
     restart: unless-stopped
     network_mode: host
